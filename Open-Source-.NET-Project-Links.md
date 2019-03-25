@@ -19,7 +19,6 @@ For a longer list, see:
 * [.NET developer projects](https://github.com/Microsoft/dotnet/blob/master/dotnet-developer-projects.md)
 * [.NET consumer projects](https://github.com/Microsoft/dotnet/blob/master/dotnet-consumer-projects.md)
 
-
 For a list of free services and tools for open source .NET projects, see:
 
 * 1. [Free Services & Tools for Open Source .NET Projects](https://github.com/Microsoft/dotnet/blob/master/dotnet-free-oss-services.md)
